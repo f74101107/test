@@ -9,10 +9,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Show OS
-        run: echo "OS: ${{ runner.os }}"
+        run: |
+          echo "OS: ${{ runner.os }}"
 
       - name: Show Secret
-        run: echo "Secret: ${{ secrets.MY_SECRET }}"
+        run: |
+          echo "Secret: ${{ secrets.MY_SECRET }}"
 
       - name: Fail intentionally
         run: exit 1
